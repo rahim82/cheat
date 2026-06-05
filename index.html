@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment PDF Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel form-panel">
+      <div class="section-title">
+        <p>Assignment 02</p>
+        <h1>PDF Generator</h1>
+      </div>
+
+      <label class="field">
+        Name
+        <input id="nameInput" type="text" placeholder="Student name" autocomplete="name" />
+      </label>
+
+      <label class="field">
+        Roll No
+        <input id="rollInput" type="text" placeholder="Roll number" autocomplete="off" />
+      </label>
+
+      <button id="generateButton" type="button">Generate PDF</button>
+      <div id="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="paper-preview" aria-label="First page preview">
+      <div class="paper">
+        <h2>Assignment: 02</h2>
+        <table>
+          <tbody>
+            <tr>
+              <th>Name</th>
+              <td id="previewName">Student Name</td>
+            </tr>
+            <tr>
+              <th>Dept</th>
+              <td>CSE (C)</td>
+            </tr>
+            <tr>
+              <th>Roll No</th>
+              <td id="previewRoll">Roll Number</td>
+            </tr>
+            <tr>
+              <th>Paper Name</th>
+              <td>Microprocessors &amp; Microcontrollers</td>
+            </tr>
+            <tr>
+              <th>Paper Code</th>
+              <td>AEI 2205</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="sample-content">
+          <h3>Module 1</h3>
+          <p>i. RISC architecture is used in</p>
+          <p>(c) PIC16F877</p>
+          <p>ii. Find the incorrect mnemonics</p>
+          <p>(a) LDAX C100H</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
